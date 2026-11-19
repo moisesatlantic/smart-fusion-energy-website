@@ -1,0 +1,238 @@
+{
+  "Global": {
+    "Navigation": {
+      "MENU": ["Technology · Our Machines · About · Careers · News · Contact"],
+      "HIRING CALL-TO-ACTION (RECURRING)": ["We're hiring. Join our team →"]
+    },
+    "Footer": {
+      "COMPANY DETAILS": [
+        "SMART Fusion Energy **[TBC: razón social]** · CIU3A, University of Seville, **[TBC: dirección]**, Seville, Spain · **[TBC: CIF / registro mercantil]**"
+      ],
+      "LINKS": [
+        "Technology · Our Machines · About · Careers · News · Contact · Legal notice · Privacy policy · Cookie policy · LinkedIn **[TBC: URL]**"
+      ]
+    }
+  },
+  "Home": {
+    "Hero": {
+      "HEADLINE (H1)": ["Making fusion energy a commercial reality."],
+      "SUBHEADLINE": [
+        "Building Europe's most capital-efficient pathway to commercial fusion energy."
+      ],
+      "PARAGRAPH": [
+        "Born at the University of Seville, SMART Fusion Energy combines the most proven fusion concept, the tokamak, with the latest breakthroughs: compact spherical design, high-temperature superconducting (HTS) magnets and negative triangularity. Our roadmap goes from SMART, operating today, to BRIGHT, our pilot plant and neutron source, and eBRIGHT, our commercial power plant."
+      ],
+      "BUTTON": ["We're hiring, join our team →"]
+    },
+    "Our vision": {
+      "STATEMENT": ["The most promising roadmap to commercial fusion energy."],
+      "PARAGRAPH": [
+        "We combine the most proven fusion device, the tokamak, with the latest technology breakthroughs: compact machines, HTS magnets and negative triangularity. Each one makes fusion smaller, simpler or more robust. Together, they open the most capital-efficient path from the laboratory to commercial fusion power."
+      ],
+      "BUTTON": ["Learn more about us →"]
+    },
+    "Our machines": {
+      "INTRO": [
+        "Three steps, one roadmap. SMART validates the physics, BRIGHT demonstrates the technology and eBRIGHT will deliver commercial fusion energy."
+      ],
+      "SMART (CARD)": [
+        "The SMall Aspect Ratio Tokamak, designed and built at the University of Seville with the Princeton Plasma Physics Laboratory. A unique spherical tokamak able to operate with negative triangularity, already producing plasmas."
+      ],
+      "BRIGHT (CARD)": [
+        "Our next tokamak. BRIGHT will serve as a fusion pilot plant and as a volumetric neutron source to test the materials and components that power plants will need."
+      ],
+      "EBRIGHT (CARD)": [
+        "Our commercial fusion power plant, built on everything we learn from SMART and BRIGHT. **[TBC: potencia y plazo]**"
+      ],
+      "BUTTON": ["Explore our machines →"]
+    },
+    "Fusion ecosystem": {
+      "PARAGRAPH": [
+        "Fusion is an engineering challenge as much as a physics one. Our team combines the scientists of the University of Seville's Plasma Science and Fusion Technology Laboratory (PSFT) with engineers who have designed, built and operated fusion machines across the sector, from ITER to Tokamak Energy. We work closely with the University of Seville and the Princeton Plasma Physics Laboratory, and we are building a network of industrial partners to manufacture and test the components BRIGHT requires. **[TBC: alianzas o consorcios]**"
+      ],
+      "HIRING LINE": ["Help us make fusion a commercial reality. View careers →"]
+    },
+    "Our progress": {
+      "NEWS": ["Latest 4 news items (image, date, headline). View all news →"]
+    }
+  },
+  "Technology": {
+    "Intro": {
+      "HEADLINE (H1)": ["What are we building?"],
+      "PARAGRAPH": [
+        "SMART Fusion Energy builds on the tokamak, the most studied and most advanced fusion concept, and combines it with three ideas that make it smaller, simpler and more robust: negative triangularity, a compact spherical design and high-temperature superconducting magnets."
+      ]
+    },
+    "Negative triangularity": {
+      "TITLE": ["Turning the plasma upside down"],
+      "TEXT": [
+        "In most tokamaks, the plasma cross-section looks like the letter D. Negative triangularity reverses that D. This offers the potential to reach reactor-grade performance in L-mode, without the violent edge instabilities (ELMs) that come with the high-confinement H-mode and can damage the machine. It also spreads the exhaust heat over a larger area, making it easier to handle."
+      ]
+    },
+    "Compact by design": {
+      "TITLE": ["Compact by design"],
+      "TEXT": [
+        "Spherical tokamaks have a low aspect ratio: the plasma is shaped more like a cored apple than a thin ring. This makes them highly efficient at confining plasma for their size, which means smaller machines that are faster and cheaper to build."
+      ]
+    },
+    "HTS magnets": {
+      "TITLE": ["High-field magnets, smaller footprint"],
+      "TEXT": [
+        "High-temperature superconductors (HTS) enable much stronger magnetic fields in a smaller space. Stronger fields confine the plasma better, so the whole fusion system can be more compact. **[TBC: qué hace SFE en imanes HTS]**"
+      ]
+    },
+    "Proven on SMART": {
+      "TEXT": [
+        "Our approach is grounded in real experiments. SMART is our platform to develop and validate the physics and technologies of negative-triangularity spherical tokamaks, and every campaign feeds directly into the design of BRIGHT. **[TBC: vídeo o publicaciones de SMART]**"
+      ]
+    },
+    "From physics to engineering": {
+      "TEXT": [
+        "A fusion pilot plant requires integrated engineering: magnets, power supplies, vacuum systems, heating, diagnostics and remote handling. Our engineers bring experience from ITER, Tokamak Energy and other fusion programmes, and work side by side with our physicists from the first design stage."
+      ]
+    },
+    "Closing": {
+      "TEXT": [
+        "These technologies come together in our machines: SMART, BRIGHT and eBRIGHT. (Cards linking to Our Machines.)"
+      ]
+    }
+  },
+  "Our Machines": {
+    "SMART": {
+      "HEADLINE": ["SMART: proving a new shape for fusion"],
+      "TEXT": [
+        "The SMall Aspect Ratio Tokamak (SMART) was designed and built by the PSFT laboratory of the University of Seville, in collaboration with the Princeton Plasma Physics Laboratory. It is a unique spherical tokamak, built to study both positive and negative triangularity plasmas in the same machine. SMART produced its first plasma in **[TBC: fecha]** and is now our platform to validate the physics, control systems and technologies that BRIGHT will need."
+      ],
+      "KEY FIGURES": [
+        "- Major radius **[TBC]**",
+        "- Toroidal field **[TBC]**",
+        "- Plasma current **[TBC]**",
+        "- Pulse length **[TBC]**"
+      ]
+    },
+    "BRIGHT": {
+      "HEADLINE": ["BRIGHT: our pilot plant and neutron source"],
+      "TEXT": [
+        "BRIGHT scales up the concept validated on SMART into a machine with two missions. As a pilot plant, it will demonstrate the integrated technologies and operation needed for a commercial fusion power plant. As a volumetric neutron source, it will produce a high flux of fusion neutrons to test and qualify materials and components, such as breeding blankets, under real fusion conditions."
+      ],
+      "KEY FIGURES / TIMELINE / SITE": [],
+      "\\[TBC: CEO\\]": []
+    },
+    "eBRIGHT": {
+      "HEADLINE": ["eBRIGHT: commercial fusion energy"],
+      "TEXT": [
+        "eBRIGHT is our commercial fusion power plant. It will bring together negative triangularity, a compact spherical design and HTS magnets, proven on SMART and BRIGHT, to deliver clean, safe and abundant electricity. **[TBC: potencia, plazo y emplazamiento]**"
+      ]
+    }
+  },
+  "About": {
+    "Our progress so far": {
+      "INTRO": [
+        "From a university laboratory to a fusion company: the milestones that brought us here, and the ones ahead."
+      ],
+      "TIMELINE": [
+        "- **[TBC: año]** Design of SMART begins at the University of Seville, with PPPL",
+        "- **[TBC]** SMART first plasma",
+        "- **[TBC]** SMART Fusion Energy is founded as a spin-off of the University of Seville",
+        "- **[TBC]** BRIGHT conceptual design",
+        "- **[TBC]** BRIGHT first plasma",
+        "- **[TBC]** eBRIGHT"
+      ]
+    },
+    "Our team": {
+      "TEXT": [
+        "SMART Fusion Energy was born from the Plasma Science and Fusion Technology Laboratory (PSFT) of the University of Seville, one of Europe's most active university groups in fusion research. We combine that scientific foundation with engineers who bring hands-on experience from fusion machines and companies worldwide, from ITER to Tokamak Energy. We are a fast-growing team of **[TBC: nº]** physicists and engineers in Seville."
+      ]
+    },
+    "Leadership": {
+      "PROFILES": [
+        "- Prof. Manuel García Muñoz, Co-Founder and CEO **[TBC: bio de ~100 palabras, foto y LinkedIn]**",
+        "- Prof. Eleonora Viezzer, Co-Founder and CTO **[TBC: bio de ~100 palabras, foto y LinkedIn]**"
+      ]
+    },
+    "Our partners": {
+      "TEXT": [
+        "University of Seville: SMART Fusion Energy is a spin-off of its PSFT laboratory, and the University, through its Research Foundation (FIUS), is a promoter of the company. Princeton Plasma Physics Laboratory (PPPL): collaborated with the University of Seville on the design of SMART. Industrial partners: **[TBC]**"
+      ]
+    },
+    "Our location": {
+      "TEXT": [
+        "Seville, Spain. Our headquarters are at CIU3A, the University of Seville's innovation centre, close to the SMART tokamak. **[TBC: dirección]**"
+      ]
+    },
+    "FAQ": {
+      "WHAT IS SMART FUSION ENERGY?": [
+        "A fusion energy company founded as a spin-off of the University of Seville's PSFT laboratory. We combine the tokamak with negative triangularity, a compact spherical design and HTS magnets, on a roadmap from SMART to BRIGHT and eBRIGHT, our commercial power plant."
+      ],
+      "WHAT IS A TOKAMAK?": [
+        "A machine that uses powerful magnetic fields to confine a plasma, a gas heated to over 100 million degrees, in the shape of a ring. At those temperatures light atoms fuse and release energy, the same process that powers the Sun. It is the most studied and most advanced fusion concept."
+      ],
+      "WHAT IS A SPHERICAL TOKAMAK?": [
+        "A tokamak with a low aspect ratio: its plasma is shaped more like a cored apple than a thin doughnut. It confines plasma very efficiently for its size, enabling more compact machines."
+      ],
+      "WHAT IS NEGATIVE TRIANGULARITY?": [
+        "It describes the shape of the plasma cross-section. Conventional tokamaks use a D-shaped plasma; negative triangularity reverses it. This offers the potential to reach high performance in L-mode, avoiding the edge instabilities that can damage the machine, and spreads the exhaust heat over a larger area."
+      ],
+      "WHY HTS MAGNETS?": [
+        "High-temperature superconductors produce much stronger magnetic fields in a smaller space, which allows more compact fusion machines."
+      ],
+      "WHAT ARE SMART, BRIGHT AND EBRIGHT?": [
+        "SMART is our experimental platform at the University of Seville. BRIGHT will be our pilot plant and volumetric neutron source. eBRIGHT will be our commercial fusion power plant."
+      ],
+      "WHAT IS A VOLUMETRIC NEUTRON SOURCE AND WHY DOES IT MATTER?": [
+        "Fusion reactions produce high-energy neutrons that damage materials over time. Before building power plants, the industry needs to test how materials and components, such as breeding blankets, behave under this neutron flux. A volumetric neutron source makes those tests possible at scale."
+      ],
+      "WHEN WILL FUSION REACH THE GRID?": [],
+      "\\[TBC: CEO\\]": [],
+      "WHERE ARE YOU BASED?": [
+        "In Seville, Spain, at the University of Seville's CIU3A innovation centre."
+      ],
+      "WHO WORKS AT SMART FUSION ENERGY?": [
+        "Physicists from the PSFT laboratory and engineers with experience on fusion machines and companies from ITER to Tokamak Energy. We are growing: see our open positions."
+      ]
+    }
+  },
+  "Careers": {
+    "Why join us": {
+      "TEXT": [
+        "Fusion could change how the world produces energy, and the next decade will decide who builds it. At SMART Fusion Energy you will work on real machines, not just on paper: from experiments on SMART to the design of BRIGHT. You will join a small, ambitious team where your work has a direct impact."
+      ]
+    },
+    "Our teams": {
+      "AREAS": [
+        "- Physics: plasma scenarios, modelling and experiments on SMART.",
+        "- Engineering: design and integration of BRIGHT, from magnets to vacuum and power systems.",
+        "- Manufacturing & Assembly: turning designs into hardware, from components to the full machine.",
+        "- Operations & Business: partnerships, funding and the processes that keep us moving."
+      ]
+    },
+    "How we work": {
+      "01 SAFETY BY DESIGN": [
+        "We build on decades of experience in energy, plasma physics and nuclear engineering, with clear safety margins from the start."
+      ],
+      "02 PROVEN FOUNDATIONS, FOCUSED INNOVATION": [
+        "We use technologies and methods that have demonstrated they work, and apply new developments where they deliver measurable improvements."
+      ],
+      "03 COMPACT BY DESIGN": [
+        "We reduce system size, complexity and infrastructure needs to make each solution easier to manufacture, install and operate."
+      ],
+      "04 EFFICIENCY IN EVERY DECISION": [
+        "We optimise cost, material use, maintenance and construction time from the earliest design stages."
+      ],
+      "05 VERIFIABLE PROGRESS": [
+        "We turn scientific advances into measurable engineering milestones, supported by transparent data and realistic performance and cost targets."
+      ]
+    },
+    "Benefits": {
+      "TEXT": [],
+      "\\[TBC: p. ej. stock options, flexibilidad, formación, conferencias\\]": []
+    },
+    "Open positions": {
+      "TEXT": [
+        "We are growing. New positions will be published here soon. Don't see the right role? Send us your CV and tell us how you would like to contribute: **[TBC: email de empleo]**"
+      ]
+    }
+  },
+  "News": {},
+  "Contact": {}
+}
