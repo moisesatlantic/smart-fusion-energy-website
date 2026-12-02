@@ -898,3 +898,51 @@ html {
     transition: none !important;
   }
 }
+/* Gradient blur glow for highlighted sections */
+.home-hero,
+.page-intro,
+.join-band {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.home-hero::before,
+.page-intro::before,
+.join-band::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: 760px;
+  height: 520px;
+  right: -140px;
+  top: -180px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 40%, oklch(0.705 0.213 47.604 / 0.45), oklch(0.553 0.195 38.402 / 0.18) 45%, transparent 70%);
+  filter: blur(90px);
+}
+.home-hero::after,
+.page-intro::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: 620px;
+  height: 460px;
+  left: -180px;
+  bottom: -200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, oklch(0.45 0.12 255 / 0.55), transparent 70%);
+  filter: blur(100px);
+}
+.join-band::before {
+  width: 900px;
+  height: 300px;
+  left: 50%;
+  right: auto;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  filter: blur(110px);
+  opacity: 0.6;
+}
+.home-hero .hero-grid { z-index: 0; }
